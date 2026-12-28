@@ -4,6 +4,22 @@
 
 ---
 
+## Featured Project
+
+### [FinOps Governance Framework](https://github.com/marioburgos-itam/finops-governance-framework)
+
+An integrated operating model connecting strategic procurement, ITAM, cloud financial management, finance, and engineering.
+
+- Cloud cost allocation and financial accountability
+- Commercial strategy and commitment optimization
+- Governance policies and operating models
+- SQL-based cost analysis and synthetic datasets
+- Performance measurement and implementation roadmap
+
+[Explore the complete framework](https://github.com/marioburgos-itam/finops-governance-framework)
+
+---
+
 ## About Me
 
 I am an IT procurement and asset management leader focused on bridging the gap between technology, finance, engineering, and business strategy.
